@@ -3,24 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Проекты — Цифровой сад</title>
+  <title data-ru="Проекты — Цифровой сад" data-en="Projects — Digital Garden" data-jp="プロジェクト — デジタルガーデン">Проекты — Цифровой сад</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page">
 
     <div class="header">
-      <div><a href="/" style="color: inherit; text-decoration: none;">цифровой сад</a></div>
+      <div>
+        <a href="index.html" style="color: inherit; text-decoration: none;"
+           data-ru="цифровой сад"
+           data-en="digital garden"
+           data-jp="デジタルガーデン">цифровой сад</a>
+      </div>
       <div class="langs">
-        <span class="active">ru</span>
-        <span>en</span>
-        <span>jp</span>
+        <span class="active" data-lang="ru">ru</span>
+        <span data-lang="en">en</span>
+        <span data-lang="jp">jp</span>
       </div>
     </div>
 
     <div class="intro">
-      <p>Проекты</p>
-      <p style="color: var(--muted); margin-top: 12px; font-size: 14px;">
+      <p data-ru="Проекты" data-en="Projects" data-jp="プロジェクト">Проекты</p>
+      <p style="color: var(--muted); margin-top: 12px; font-size: 14px;"
+         data-ru="То, что растёт. Буду возвращаться и доращивать."
+         data-en="Things that are growing. I'll come back and nurture them."
+         data-jp="育っているもの。また戻ってきて育てていきます。">
         То, что растёт. Буду возвращаться и доращивать.
       </p>
     </div>
@@ -28,30 +36,47 @@
     <div class="recent" style="border-top: none; padding-top: 16px;">
       <ul>
         <li style="margin-bottom: 28px;">
-          <div style="font-size: 13px; color: var(--muted); margin-bottom: 4px;">
-          evergreen · обновлено 2026-09-19
+          <div style="font-size: 13px; color: var(--muted); margin-bottom: 4px;"
+               data-ru="evergreen · обновлено 2026-09-19"
+               data-en="evergreen · updated 2026-09-19"
+               data-jp="evergreen · 更新日 2026-09-19">
+            evergreen · обновлено 2026-09-19
           </div>
           <a href="https://github.com/TemaKutsenko/SyslogServer">SyslogServer</a>
-          <p style="color: var(--muted); margin-top: 12px; font-size: 14px;">
-        Программа предназначена для приема Syslog-сообщений от сетевого оборудования по UDP (порт 514) и сохранения логов в файловой системе.
-      </p>
+          <p style="color: var(--muted); margin-top: 12px; font-size: 14px;"
+             data-ru="Программа предназначена для приема Syslog-сообщений от сетевого оборудования по UDP (порт 514) и сохранения логов в файловой системе."
+             data-en="A service designed to receive Syslog messages from network equipment over UDP (port 514) and save logs to the file system."
+             data-jp="ネットワーク機器からUDP（ポート514）経由でSyslogメッセージを受信し、ファイルシステムにログを保存するプログラムです。">
+            Программа предназначена для приема Syslog-сообщений от сетевого оборудования по UDP (порт 514) и сохранения логов в файловой системе.
+          </p>
         </li>
         <li style="margin-bottom: 28px;">
-          <div style="font-size: 13px; color: var(--muted); margin-bottom: 4px;">
-          seedling · обновлено 2026-12-03
+          <div style="font-size: 13px; color: var(--muted); margin-bottom: 4px;"
+               data-ru="seedling · обновлено 2026-12-03"
+               data-en="seedling · updated 2026-12-03"
+               data-jp="seedling · 更新日 2026-12-03">
+            seedling · обновлено 2026-12-03
           </div>
-          <a href="https://https://github.com/TemaKutsenko/network-collector-desktop">Network Collector (Desktop)</a>
-          <p style="color: var(--muted); margin-top: 12px; font-size: 14px;">
-        Система управления сетевой инфраструктурой. Desktop-приложение на Wails + существующее ядро сбора Syslog и резервных копий.
-      </p>
+          <a href="https://github.com/TemaKutsenko/network-collector-desktop">Network Collector (Desktop)</a>
+          <p style="color: var(--muted); margin-top: 12px; font-size: 14px;"
+             data-ru="Система управления сетевой инфраструктурой. Desktop-приложение на Wails + существующее ядро сбора Syslog и резервных копий."
+             data-en="Network infrastructure management system. A Wails desktop application powered by an existing Syslog and backup collection core."
+             data-jp="ネットワークインフラ管理システム。Wails製のデスクトップアプリと、既存のSyslog・バックアップ収集コアを組み合わせています。">
+            Система управления сетевой инфраструктурой. Desktop-приложение на Wails + существующее ядро сбора Syslog и резервных копий.
+          </p>
         </li>
       </ul>
     </div>
 
     <nav class="nav" style="margin-top: 80px;">
-      <a href="/">← На главную</a>
+      <a href="index.html"
+         data-ru="← На главную"
+         data-en="← Home"
+         data-jp="← ホームへ">← На главную</a>
     </nav>
 
   </div>
+
+  <script src="lang.js"></script>
 </body>
 </html>
