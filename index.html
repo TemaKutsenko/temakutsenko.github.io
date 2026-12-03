@@ -3,35 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Цифровой сад</title>
+  <title data-ru="Цифровой сад" data-en="Digital Garden" data-jp="デジタルガーデン">Цифровой сад</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page">
 
     <div class="header">
-      <div>цифровой сад</div>
+      <div data-ru="цифровой сад" data-en="digital garden" data-jp="デジタルガーデン">цифровой сад</div>
       <div class="langs">
-        <span class="active">ru</span>
-        <span>en</span>
-        <span>jp</span>
+        <span class="active" data-lang="ru">ru</span>
+        <span data-lang="en">en</span>
+        <span data-lang="jp">jp</span>
       </div>
     </div>
 
     <div class="intro">
-      <p>Привет. Я сетевой инженер.</p>
-      <p>Строю и сопровождаю отказоустойчивые сети, занимаюсь информационной безопасностью и пишу код для систем логирования и автоматизации.</p>
-      <p>Это мой цифровой сад — место без шума и лишних слов.</p>
+      <p data-ru="Привет. Я сетевой инженер."
+         data-en="Hi. I'm a network engineer."
+         data-jp="こんにちは。ネットワークエンジニアです。">Привет. Я сетевой инженер.</p>
+      <p data-ru="Строю и сопровождаю отказоустойчивые сети, занимаюсь информационной безопасностью и пишу код для систем логирования и автоматизации."
+         data-en="I build and maintain fault-tolerant networks, work on information security, and write code for logging and automation systems."
+         data-jp="耐障害性の高いネットワークの構築・運用や情報セキュリティに携わり、ログ収集や自動化のコードを書いています。">Строю и сопровождаю отказоустойчивые сети, занимаюсь информационной безопасностью и пишу код для систем логирования и автоматизации.</p>
+      <p data-ru="Это мой цифровой сад — место без шума и лишних слов."
+         data-en="This is my digital garden — a quiet place without noise or unnecessary words."
+         data-jp="ここは私のデジタルガーデンです。ノイズや余計な言葉のない静かな場所です。">Это мой цифровой сад — место без шума и лишних слов.</p>
     </div>
 
-   <nav class="nav">
-  <a href="/notes.html">Заметки</a>
-  <a href="/projects.html">Проекты</a>
-  <a href="/contacts.html">Контакты</a>
-</nav>
+    <nav class="nav">
+      <a href="notes.html" data-ru="Заметки" data-en="Notes" data-jp="ノート">Заметки</a>
+      <a href="projects.html" data-ru="Проекты" data-en="Projects" data-jp="プロジェクト">Проекты</a>
+      <a href="contacts.html" data-ru="Контакты" data-en="Contacts" data-jp="連絡先">Контакты</a>
+    </nav>
 
     <div class="recent">
-      <div class="recent-title">Последние записи</div>
+      <div class="recent-title" data-ru="Последние записи" data-en="Recent entries" data-jp="最近の記録">Последние записи</div>
       <ul>
         <li>
           <span class="date">2026-12-03</span>
@@ -39,16 +45,20 @@
         </li>
         <li>
           <span class="date">2026-12-01</span>
-          <a href="/notes.html">Почему я завёл цифровой сад?</a>
+          <a href="notes.html"
+             data-ru="Почему я завёл цифровой сад?"
+             data-en="Why did I start a digital garden?"
+             data-jp="なぜデジタルガーデンを始めたのか">Почему я завёл цифровой сад?</a>
         </li>
         <li>
           <span class="date">2026-09-19</span>
           <a href="https://github.com/TemaKutsenko/SyslogServer">SyslogServer</a>
         </li>
-        
       </ul>
     </div>
 
   </div>
+
+  <script src="lang.js"></script>
 </body>
 </html>
