@@ -3,24 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Заметки — Цифровой сад</title>
+  <title data-ru="Заметки — Цифровой сад" data-en="Notes — Digital Garden" data-jp="ノート — デジタルガーデン">Заметки — Цифровой сад</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="page">
 
     <div class="header">
-      <div><a href="/" style="color: inherit; text-decoration: none;">цифровой сад</a></div>
+      <div>
+        <a href="index.html" style="color: inherit; text-decoration: none;"
+           data-ru="цифровой сад"
+           data-en="digital garden"
+           data-jp="デジタルガーデン">цифровой сад</a>
+      </div>
       <div class="langs">
-        <span class="active">ru</span>
-        <span>en</span>
-        <span>jp</span>
+        <span class="active" data-lang="ru">ru</span>
+        <span data-lang="en">en</span>
+        <span data-lang="jp">jp</span>
       </div>
     </div>
 
     <div class="intro">
-      <p>Заметки</p>
-      <p style="color: var(--muted); margin-top: 12px; font-size: 14px;">
+      <p data-ru="Заметки" data-en="Notes" data-jp="ノート">Заметки</p>
+      <p style="color: var(--muted); margin-top: 12px; font-size: 14px;"
+         data-ru="Короткие записи, мысли, идеи."
+         data-en="Short notes, thoughts, ideas."
+         data-jp="短い記録、思考、アイデア。">
         Короткие записи, мысли, идеи.
       </p>
     </div>
@@ -31,22 +39,33 @@
           <div style="font-size: 13px; color: var(--muted); margin-bottom: 6px;">
             2026-12-01
           </div>
-          <a>Почему я завёл цифровой сад? <br>
-Долгое время мысли и прогресс жили в разных местах: в заметках телефона, в голове, в черновиках.
-Хотелось одного тихого места, где можно оставлять следы без шума и давления «выложить идеально».
-Цифровой сад — это не блог и не портфолио.
-Это пространство, в котором можно сажать незаконченные мысли, возвращаться к ним и медленно доращивать.
-Здесь не нужно гнаться за регулярностью и охватом.
-Достаточно время от времени оставлять что-то живое.</a>
+          <a data-ru="Почему я завёл цифровой сад?"
+             data-en="Why did I start a digital garden?"
+             data-jp="なぜデジタルガーデンを始めたのか">Почему я завёл цифровой сад?</a>
+          <p style="color: var(--muted); margin-top: 12px; font-size: 14px; line-height: 1.7;"
+             data-ru="Долгое время мысли и прогресс жили в разных местах: в заметках телефона, в голове, в черновиках. Хотелось одного тихого места, где можно оставлять следы без шума и давления «выложить идеально». Цифровой сад — это не блог и не портфолио. Это пространство, в котором можно сажать незаконченные мысли, возвращаться к ним и медленно доращивать. Здесь не нужно гнаться за регулярностью и охватом. Достаточно время от времени оставлять что-то живое."
+             data-en="For a long time, thoughts and progress lived in different places: in phone notes, in my head, in drafts. I wanted one quiet place to leave traces without noise or the pressure to 'publish perfectly.' A digital garden is not a blog or a portfolio. It is a space where you can plant unfinished thoughts, return to them, and slowly nurture them. Here, there is no need to chase regularity or reach. It is enough to leave something alive from time to time."
+             data-jp="長い間、思考や進捗はスマホのメモや頭の中、下書きなど別々の場所に散らばっていました。ノイズや「完璧に公開しなければ」というプレッシャーなしに足跡を残せる、静かな場所が一つ欲しかったのです。デジタルガーデンはブログでもポートフォリオでもありません。未完成の考えを植え、そこに戻ってゆっくり育てていく空間です。定期的な更新や拡散を追いかける必要はなく、ときどき何か生きたものを残すだけで十分なのです。">
+            Долгое время мысли и прогресс жили в разных местах: в заметках телефона, в голове, в черновиках.
+            Хотелось одного тихого места, где можно оставлять следы без шума и давления «выложить идеально».
+            Цифровой сад — это не блог и не портфолио.
+            Это пространство, в котором можно сажать незаконченные мысли, возвращаться к ним и медленно доращивать.
+            Здесь не нужно гнаться за регулярностью и охватом.
+            Достаточно время от времени оставлять что-то живое.
+          </p>
         </li>
-  
       </ul>
     </div>
 
     <nav class="nav" style="margin-top: 80px;">
-      <a href="/">← На главную</a>
+      <a href="index.html"
+         data-ru="← На главную"
+         data-en="← Home"
+         data-jp="← ホームへ">← На главную</a>
     </nav>
 
   </div>
+
+  <script src="lang.js"></script>
 </body>
 </html>
